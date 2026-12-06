@@ -1,24 +1,33 @@
+
 import React from 'react'
 import { Route, Routes } from 'react-router-dom'
 
+import Login from './pages/Login'
+import Feed from './pages/Feed'
+import Messages from './pages/Messages'
+import ChatBox from './pages/ChatBox'
+import Connections from './pages/Connections'
+import Discover from './pages/Discover'
+import Profile from './pages/Profile'
+import CreatePost from './pages/CreatePost'
+
 const App = () => {
-  return (
-    <>
-      <Routes>
-        <Route path="/" element={<Login />} >
-          <Route index element={<Feed />} />
-          <Route path='messages/:userId' element={<Messages />} />
-          <Route path='messages' element={<ChatBox />} />
-          <Route path='connections' element={<Connections />} />
-          <Route path='discover' element={<Discover />} />
-          <Route path='profile' element={<Profile />} />
-          <Route path='profile/:profileId' element={<Profile />} />
-          <Route path='create-post' element={<CreatePost />} />
-        </Route>
-        /* We have created all the necessary routes that will display different pages based on the different routes */
-      </Routes>
-    </>
-  )
+    return (
+        <>
+            <Routes>
+                <Route path="/" element={<Login />}>
+                    <Route index element={<Feed />} />
+                    <Route path='messages/:userId' element={<Messages />} />
+                    <Route path='messages' element={<ChatBox />} />
+                    <Route path='connections' element={<Connections />} />
+                    <Route path='discover' element={<Discover />} />
+                    <Route path='profile' element={<Profile />} />
+                    <Route path='profile/:profileId' element={<Profile />} />
+                    <Route path='create-post' element={<CreatePost />} />
+                </Route>
+            </Routes>
+        </>
+    )
 }
 
 export default App
