@@ -275,8 +275,6 @@ export const dummyMessagesData = [
     },
 ]
 
-
-
 export const dummyConnectionsData = [
     dummyUserData,
     dummyUser2Data,
